@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Josiah Lucas Landscaping</title>
+  <meta name="description" content="Get in touch with Josiah Lucas Landscaping." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="6" fill="#1B2E22"/>
+          <path d="M2 23 L10 13 L14 17 L22 7 L30 23 Z" fill="#4F6F4B"/>
+          <path d="M2 25 L11 19 L20 25 L30 19 L30 27 L2 27 Z" fill="#B5602E"/>
+        </svg>
+        Josiah Lucas Landscaping
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <span class="nav-phone">(208) 555-0142</span>
+        <a class="btn btn-outline" href="schedule.html">Book a visit</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Get in touch</span>
+        <h1>Questions before you book? Send a message.</h1>
+        <p>For a specific time slot, use the scheduling page instead — this is for general questions, quotes on bigger projects, or anything that doesn't fit a form field.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid" style="grid-template-columns: 1fr 0.8fr; gap:56px; align-items:start;">
+
+          <div>
+            <span class="eyebrow">Send a message</span>
+            <h2 style="margin:14px 0 28px; font-size:1.6rem;">We usually reply same day</h2>
+
+            <form data-contact-form novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="c-name">Full name</label>
+                  <input id="c-name" name="name" type="text" required />
+                </div>
+                <div class="field">
+                  <label for="c-phone">Phone <span class="hint">optional</span></label>
+                  <input id="c-phone" name="phone" type="tel" />
+                </div>
+                <div class="field field--full">
+                  <label for="c-email">Email</label>
+                  <input id="c-email" name="email" type="email" required />
+                </div>
+                <div class="field field--full">
+                  <label for="c-message">Message</label>
+                  <textarea id="c-message" name="message" placeholder="What can we help with?" required></textarea>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block mt-lg">Send message</button>
+              <div class="form-status" data-form-status role="status"></div>
+              <p class="form-note">
+                This button opens a pre-filled email in your mail app — it isn't wired to a
+                server yet. Connect a form service (Formspree, Netlify Forms) or your own
+                backend in <code>js/main.js</code> to receive messages directly.
+              </p>
+            </form>
+          </div>
+
+          <div>
+            <span class="eyebrow">Other ways to reach us</span>
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h4l2 5-2.5 1.5a11 11 0 0 0 5 5L13 14l5 2v4a2 2 0 0 1-2 2c-8.3 0-15-6.7-15-15a2 2 0 0 1 2-2Z"/></svg>
+                <div>
+                  <h4>Phone</h4>
+                  <a href="tel:+12085550142">(208) 555-0142</a>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4Z"/><path d="m4 6 8 7 8-7"/></svg>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:hello@josiahlucaslandscaping.com">hello@josiahlucaslandscaping.com</a>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                <div>
+                  <h4>Service area</h4>
+                  <p>Boise, Meridian, Eagle, Nampa, Star</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+                <div>
+                  <h4>Hours</h4>
+                  <p>Mon – Fri, 8:00 AM – 5:00 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card mt-lg">
+              <h3>Need a specific time?</h3>
+              <p style="margin-bottom:16px;">Skip the back-and-forth and grab an open slot directly.</p>
+              <a class="btn btn-outline btn-block" href="schedule.html">Go to scheduling</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" rx="6" fill="#1B2E22"/>
+              <path d="M2 23 L10 13 L14 17 L22 7 L30 23 Z" fill="#4F6F4B"/>
+              <path d="M2 25 L11 19 L20 25 L30 19 L30 27 L2 27 Z" fill="#B5602E"/>
+            </svg>
+            Josiah Lucas Landscaping
+          </div>
+          <p>Lawn care, garden design, and seasonal cleanup for the Treasure Valley.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Site</h4>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+12085550142">(208) 555-0142</a>
+          <a href="mailto:hello@josiahlucaslandscaping.com">hello@josiahlucaslandscaping.com</a>
+          <p>Boise, ID — serving the Treasure Valley</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Josiah Lucas Landscaping</span>
+        <span>Site template — replace placeholder copy &amp; photos before launch</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

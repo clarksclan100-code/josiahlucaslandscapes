@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Schedule a Visit — Josiah Lucas Landscaping</title>
+  <meta name="description" content="Pick an open time slot and request a visit from Josiah Lucas Landscaping." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="6" fill="#1B2E22"/>
+          <path d="M2 23 L10 13 L14 17 L22 7 L30 23 Z" fill="#4F6F4B"/>
+          <path d="M2 25 L11 19 L20 25 L30 19 L30 27 L2 27 Z" fill="#B5602E"/>
+        </svg>
+        Josiah Lucas Landscaping
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="schedule.html" aria-current="page">Schedule</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <span class="nav-phone">(208) 555-0142</span>
+        <a class="btn btn-outline" href="schedule.html">Book a visit</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Schedule</span>
+        <h1>Pick a time, tell us what's going on.</h1>
+        <p>Choose an open slot below and submit your details. We'll confirm by phone or text within one business day — nothing is booked until we call you back.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid" style="grid-template-columns: 1.1fr 1fr; gap:56px; align-items:start;">
+
+          <div>
+            <span class="eyebrow">1. Choose a time</span>
+            <h2 style="margin:14px 0 28px; font-size:1.6rem;">Open slots this week &amp; next</h2>
+
+            <div data-slot-grid>
+              <div class="slot-day">
+                <span class="slot-day-label">This week</span>
+                <div class="slot-grid">
+                  <button type="button" class="slot" data-slot="Thu 06/25 — 9:00 AM">Thu 06/25<br>9:00 AM</button>
+                  <button type="button" class="slot" data-slot="Thu 06/25 — 1:00 PM">Thu 06/25<br>1:00 PM</button>
+                  <button type="button" class="slot" data-slot="Fri 06/26 — 11:00 AM">Fri 06/26<br>11:00 AM</button>
+                  <button type="button" class="slot" data-slot="Fri 06/26 — 3:00 PM">Fri 06/26<br>3:00 PM</button>
+                </div>
+              </div>
+
+              <div class="slot-day">
+                <span class="slot-day-label">Next week</span>
+                <div class="slot-grid">
+                  <button type="button" class="slot" data-slot="Mon 06/29 — 9:00 AM">Mon 06/29<br>9:00 AM</button>
+                  <button type="button" class="slot" data-slot="Tue 06/30 — 9:00 AM">Tue 06/30<br>9:00 AM</button>
+                  <button type="button" class="slot" data-slot="Tue 06/30 — 1:00 PM">Tue 06/30<br>1:00 PM</button>
+                  <button type="button" class="slot" data-slot="Wed 07/01 — 11:00 AM">Wed 07/01<br>11:00 AM</button>
+                  <button type="button" class="slot" data-slot="Thu 07/02 — 1:00 PM">Thu 07/02<br>1:00 PM</button>
+                  <button type="button" class="slot" data-slot="Fri 07/03 — 9:00 AM">Fri 07/03<br>9:00 AM</button>
+                </div>
+              </div>
+            </div>
+
+            <p class="form-note" style="margin-top:24px;">Crossed-out times are already booked. Don't see a time that works? <a href="contact.html" style="color:var(--sienna); text-decoration:underline;">Send us a message</a> instead.</p>
+          </div>
+
+          <div>
+            <span class="eyebrow">2. Your details</span>
+            <h2 style="margin:14px 0 28px; font-size:1.6rem;">Request this visit</h2>
+
+            <div class="selected-slot-banner" data-selected-slot>No time selected yet — pick one on the left.</div>
+
+            <form data-schedule-form novalidate>
+              <input type="hidden" name="slot" value="" />
+              <div class="form-grid">
+                <div class="field">
+                  <label for="sch-name">Full name</label>
+                  <input id="sch-name" name="name" type="text" required />
+                </div>
+                <div class="field">
+                  <label for="sch-phone">Phone</label>
+                  <input id="sch-phone" name="phone" type="tel" required />
+                </div>
+                <div class="field field--full">
+                  <label for="sch-email">Email</label>
+                  <input id="sch-email" name="email" type="email" required />
+                </div>
+                <div class="field field--full">
+                  <label for="sch-address">Property address</label>
+                  <input id="sch-address" name="address" type="text" placeholder="Street, city" required />
+                </div>
+                <div class="field field--full">
+                  <label for="sch-service">Service needed</label>
+                  <select id="sch-service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option>Weekly lawn care</option>
+                    <option>Garden design / bed renovation</option>
+                    <option>Seasonal cleanup</option>
+                    <option>Something else</option>
+                  </select>
+                </div>
+                <div class="field field--full">
+                  <label for="sch-notes">Anything we should know? <span class="hint">optional</span></label>
+                  <textarea id="sch-notes" name="notes" placeholder="Lot size, gate code, problem areas, etc."></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block mt-lg">Request this time</button>
+              <div class="form-status" data-form-status role="status"></div>
+              <p class="form-note">
+                This form currently saves requests in your browser only — it isn't connected to a
+                real calendar or notification system yet. To receive these requests by email or
+                text, connect a form service like Formspree or Netlify Forms, or wire the
+                <code>schedule</code> form in <code>js/main.js</code> to your own booking backend.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <rect width="32" height="32" rx="6" fill="#1B2E22"/>
+              <path d="M2 23 L10 13 L14 17 L22 7 L30 23 Z" fill="#4F6F4B"/>
+              <path d="M2 25 L11 19 L20 25 L30 19 L30 27 L2 27 Z" fill="#B5602E"/>
+            </svg>
+            Josiah Lucas Landscaping
+          </div>
+          <p>Lawn care, garden design, and seasonal cleanup for the Treasure Valley.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Site</h4>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+12085550142">(208) 555-0142</a>
+          <a href="mailto:hello@josiahlucaslandscaping.com">hello@josiahlucaslandscaping.com</a>
+          <p>Boise, ID — serving the Treasure Valley</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Josiah Lucas Landscaping</span>
+        <span>Site template — replace placeholder copy &amp; photos before launch</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
